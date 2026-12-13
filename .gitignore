@@ -1,0 +1,16 @@
+# course image archive (278 MB, over GitHub's file limit); data/ holds its extracted images
+/dsci552-images.zip
+
+# local working files that stay out of the submission
+/DSCI552-Final-Starter.ipynb
+/build_notebook.py
+/answers.json
+
+# tooling
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.idea/
+.DS_Store
+/run_full.log
+/models/
